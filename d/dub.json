@@ -1,0 +1,9 @@
+{
+	"description": "Unicode toLower/toUpper bench",
+	"license": "MIT",
+	"authors": [
+		"Sergei Giniatulin"
+	],
+	"copyright": "Copyright © 2026, Sergei Giniatulin",
+	"name": "uni_bench"
+}

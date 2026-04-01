@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/uni_bench
+uni_bench.so
+uni_bench.dylib
+uni_bench.dll
+libuni_bench.a
+uni_bench.a
+uni_bench.lib
+uni_bench-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
